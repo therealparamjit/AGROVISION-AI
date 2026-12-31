@@ -1,0 +1,15 @@
+venv/
+__pycache__/
+*.pyc
+media/
+staticfiles/
+.ipynb_checkpoints/ml_models/yield_model.pkl
+venv/
+ml_models/yield_model.pkl
+
+db.sqlite3
+
+db.sqlite3
+
+db.sqlite3
+Unable to initialize device PRN
